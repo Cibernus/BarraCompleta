@@ -7,34 +7,31 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         tabBarShowLabel: false,
-        tabBarActiveTintColor: "#007aff",       // Azul vibrante para íconos activos
-        tabBarInactiveTintColor: "#6e6e6e",     // Gris medio para íconos inactivos
+        tabBarActiveTintColor: "#fff",
+        tabBarInactiveTintColor: "#6e6e6e",
         tabBarStyle: {
-          height: 98,               // Aumenta la altura total
-          paddingBottom: 16,       // Espacio inferior
-          paddingTop: 12,          // Espacio superior
-          borderTopWidth: 0,       // Elimina borde superior
-          backgroundColor: "#fff", // Fondo blanco limpio
+          height: 98,
+          paddingBottom: 16,
+          paddingTop: 12,
+          borderTopWidth: 0,
+          backgroundColor: "#fff",
         },
       }}
     >
       <Tabs.Screen
         name="index"
         options={{
+          headerShown: false, // 👈 Esto oculta el título “index” de arriba
           tabBarIcon: ({ color, size, focused }) => (
             <View
               style={{
-                backgroundColor: focused ? "#e0e0e0" : "transparent",
+                backgroundColor: focused ? "#00bcd4" : "transparent",
                 borderRadius: 100,
                 padding: 1,
-                 width: 48, 
-                  height: 48,
-                  justifyContent: "center",
-                  alignItems: "center",
-
-
-                
-                
+                width: 48,
+                height: 48,
+                justifyContent: "center",
+                alignItems: "center",
               }}
             >
               <MaterialCommunityIcons name="home-outline" color={color} size={size} />
@@ -43,64 +40,41 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="inventario"
+        name="carrito"
         options={{
           tabBarIcon: ({ color, size, focused }) => (
             <View
               style={{
-                backgroundColor: focused ? "#e0e0e0" : "transparent",
+                backgroundColor: focused ? "#00bcd4" : "transparent",
                 borderRadius: 100,
                 padding: 1,
-                 width: 48, 
-                 height: 48,
-                justifyContent: "center",
-                alignItems: "center",
-
-              }}
-            >
-              <MaterialCommunityIcons name="archive-outline" color={color} size={size} />
-            </View>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="scanner"
-        options={{
-          tabBarIcon: ({ color, size, focused }) => (
-            <View
-              style={{
-                backgroundColor: focused ? "#e0e0e0" : "transparent",
-                borderRadius: 100,
-                padding: 1,
-                 width: 48, 
-                 height: 48,
-                justifyContent: "center",
-                alignItems: "center",
-
-              }}
-            >
-              <MaterialCommunityIcons name="barcode-scan" color={color} size={size} />
-            </View>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="reloj"
-        options={{
-          tabBarIcon: ({ color, size, focused }) => (
-            <View
-              style={{
-                backgroundColor: focused ? "#e0e0e0" : "transparent",
-                borderRadius: 100,
-                padding: 1,
-                width: 48, 
+                width: 48,
                 height: 48,
-                 justifyContent: "center",
+                justifyContent: "center",
                 alignItems: "center",
-
               }}
             >
-              <Ionicons name="time-outline" color={color} size={size} />
+              <MaterialCommunityIcons name="cart-outline" color={color} size={size} />
+            </View>
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="favoritos"
+        options={{
+          tabBarIcon: ({ color, size, focused }) => (
+            <View
+              style={{
+                backgroundColor: focused ? "#00bcd4" : "transparent",
+                borderRadius: 100,
+                padding: 1,
+                width: 48,
+                height: 48,
+                justifyContent: "center",
+                alignItems: "center",
+              }}
+            >
+              <MaterialCommunityIcons name="heart-outline" color={color} size={size} />
             </View>
           ),
         }}
@@ -111,14 +85,13 @@ export default function TabLayout() {
           tabBarIcon: ({ color, size, focused }) => (
             <View
               style={{
-                backgroundColor: focused ? "#e0e0e0" : "transparent",
+                backgroundColor: focused ? "#00bcd4" : "transparent",
                 borderRadius: 100,
                 padding: 1,
-                 width: 48, 
+                width: 48,
                 height: 48,
-                 justifyContent: "center",
+                justifyContent: "center",
                 alignItems: "center",
-
               }}
             >
               <Ionicons name="person-outline" color={color} size={size} />
